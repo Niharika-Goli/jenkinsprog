@@ -5,7 +5,7 @@ public class HelloJenkins {
         System.out.println("Hello from Java!");
         System.out.println("Welcome to Jenkins CI/CD");
 
-        int a = 10;
+        int a = 80;
         int b = 20;
 
         int sum = a + b;
